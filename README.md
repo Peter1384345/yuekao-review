@@ -97,4 +97,4 @@
 
 ## License
 
-内容整合自 high-school-knowledge-hub 与 gao2-monthly-exam-review，遵循其原有授权（MIT）。
+本仓库以 [MIT + No Capture License (MITNC-1.1)](LICENSE) 授权；内容整合自 high-school-knowledge-hub 与 gao2-monthly-exam-review。
